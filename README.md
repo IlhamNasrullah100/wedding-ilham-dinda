@@ -1,28 +1,23 @@
 # Undangan Pernikahan Ilham & Dinda
 
-Website undangan digital satu halaman untuk GitHub Pages.
+Paket ini sudah disiapkan untuk GitHub Pages.
 
-## Isi repository
+## Isi paket
+- `index.html` — halaman utama undangan.
+- `assets/css/style.css` — CSS yang sebelumnya tertanam di HTML.
+- `assets/js/script.js` — JavaScript pembuka undangan dan kontrol musik.
+- `assets/images/` — 5 gambar asli yang tertanam di file HTML sumber.
+- `assets/audio/background-music.mp3` — audio yang tertanam di file HTML sumber.
 
-- `index.html` — halaman undangan digital.
-- Seluruh gambar dan musik sudah tertanam di dalam HTML, jadi tidak perlu mengunggah folder aset terpisah.
+Font pada desain menggunakan font sistem/fallback yang ditetapkan pada CSS (Georgia, Times New Roman, Brush Script MT/Segoe Script, dan Arial). Tidak ada file font terpisah pada sumber ZIP, jadi tampilan font dekoratif dapat sedikit berbeda antarperangkat.
 
-## Cara mengunggah ke GitHub
+## Cara memasang di GitHub Pages
+1. Ekstrak ZIP ini.
+2. Buat repository GitHub baru, misalnya `undangan-ilham-dinda`.
+3. Upload seluruh isi folder ini (pastikan `index.html` berada di root repository, bukan di dalam subfolder tambahan).
+4. Buka **Settings → Pages**.
+5. Pada **Build and deployment**, pilih **Deploy from a branch**.
+6. Pilih branch `main` dan folder `/ (root)`, lalu **Save**.
+7. Tunggu proses publikasi selesai. GitHub akan menampilkan alamat situs pada bagian Pages.
 
-1. Buat repository baru di GitHub, misalnya `undangan-ilham-dinda`.
-2. Atur repository menjadi **Public** jika menggunakan GitHub Pages gratis.
-3. Unggah file `index.html` ini ke bagian paling atas/root repository (bukan di dalam folder lain).
-4. Klik **Settings** pada repository.
-5. Buka **Pages** pada menu sebelah kiri.
-6. Pada bagian **Build and deployment**, pilih:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main`
-   - **Folder:** `/ (root)`
-7. Klik **Save** dan tunggu proses deployment selesai.
-8. Buka alamat GitHub Pages yang ditampilkan di halaman Settings → Pages.
-
-## Catatan
-
-- Musik mulai setelah pengunjung menekan tombol **Buka Undangan**, karena browser umumnya membatasi autoplay audio sebelum ada interaksi pengguna.
-- Tautan `https://s.id/5rZAS` sudah dibuat dapat diklik pada bagian informasi undangan.
-- Jika melakukan perubahan pada undangan, unggah ulang `index.html` dengan nama yang sama untuk menggantikan versi sebelumnya.
+Catatan: musik biasanya baru dapat diputar setelah pengunjung menekan tombol buka undangan, sesuai aturan autoplay browser.
